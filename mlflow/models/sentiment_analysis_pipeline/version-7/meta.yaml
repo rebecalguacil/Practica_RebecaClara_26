@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1774715826070
+current_stage: None
+description: null
+last_updated_timestamp: 1774715826070
+name: sentiment_analysis_pipeline
+run_id: fad29de4827349cfa37d5e3faebcac76
+run_link: null
+source: file:///content/Practica/mlflow/561870571681613923/fad29de4827349cfa37d5e3faebcac76/artifacts/sentiment_analysis
+status: READY
+status_message: null
+storage_location: file:///content/Practica/mlflow/561870571681613923/fad29de4827349cfa37d5e3faebcac76/artifacts/sentiment_analysis
+user_id: null
+version: 7
